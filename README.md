@@ -1,16 +1,32 @@
-## Hi there 👋
+## ⌛ ZeroZeit (ZZ)
 
-<!--
-**zerozeit/zerozeit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Protocol Researcher | Cryptography | zk Systems | Core Blockchain Developer**
 
-Here are some ideas to get you started:
+Building at the edge of **cryptography, blockchain, and private systems**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚑ Focus
+
+- 🧾 Zero-Knowledge & privacy systems  
+- ⛓️ Core protocol & blockchain design  
+- 🔐 Applied cryptography  
+- ⚙️ Mechanism design  
+
+---
+
+### ⚙️ Principles
+
+- Privacy by default  
+- Verify, don’t trust  
+- Design for adversaries  
+
+---
+
+### 🕶️
+
+Not everything should be visible.
+
+---
+
+🌐 https://if3.xyz
